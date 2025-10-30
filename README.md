@@ -17,7 +17,7 @@ My goal is to combine my engineering expertise with my passion for motorsports a
 I am just starting my GitHub journey, eager to learn and share my projects soon.  
 
 ## 🌐 Connect with Me
-- [LinkedIn: Mathieu Lamaysounoube](https://www.linkedin.com/in/mathieu-lamaysounoube)  
+- [LinkedIn: Mathieu Lamaysounoube](https://www.linkedin.com/in/mathieu-lamaysounoube-a64736226/)
 
 ## ⚽ Fun & Hobbies
 - 🏎 Formula 1 & motorsports in general  
